@@ -55,7 +55,7 @@ function setLang(lang) {
   // --- Static labels ---
   document.querySelector('h1').innerHTML = t.title;
   document.querySelector('.subtitle').innerHTML =
-    `${t.madeBy} <a href="https://github.com/Xilillusion/Minecraft-BE-Totem-Maker" target="_blank" style="color:inherit;text-decoration:underline;"><b>Xilillusion</b></a>` +
+    `${t.madeBy} <a href="https://github.com/Xilillusion/Minecraft-Totem-Maker" target="_blank" style="color:inherit;text-decoration:underline;"><b>Xilillusion</b></a>` +
     `<a href="https://github.com/Xilillusion" target="_blank" style="vertical-align:text-bottom;margin-left:4px;display:inline-block;">` +
     `<svg height="20" width="20" viewBox="0 0 16 16" fill="#24292f" style="vertical-align:text-bottom;">` +
     `<path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38

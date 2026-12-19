@@ -37,8 +37,7 @@ A simple web app to generate custom Minecraft Bedrock Edition Totem of Undying t
 │   ├── pack.js        Utility tools for 2Dpack and 3Dpack
 │   ├── popup.js       Popup menu helper
 │   ├── preview.js     Preview of the uploaded images
-│   ├── switch.js      Switch between 2D and 3D modes
-│   └── totem.js       Animation of the big totem in the background
+│   └── switch.js      Switch between 2D and 3D modes
 └── img                Background images
 ```
 
