@@ -6,8 +6,10 @@ function setMode(mode) {
   // Show/hide arm type switch
   document.getElementById('armTypeRow').style.display = (mode === '3D') ? '' : 'none';
   // Button styles
-  document.getElementById('mode2D').classList.toggle('mode-btn-active', mode === '2D');
-  document.getElementById('mode3D').classList.toggle('mode-btn-active', mode === '3D');
+  document.getElementById('mode2D').style.background = (mode === '2D') ? '#0078d7' : '#e0e0e0';
+  document.getElementById('mode2D').style.color = (mode === '2D') ? '#fff' : '#0078d7';
+  document.getElementById('mode3D').style.background = (mode === '3D') ? '#0078d7' : '#e0e0e0';
+  document.getElementById('mode3D').style.color = (mode === '3D') ? '#fff' : '#0078d7';
 
   // Show/hide download buttons
   const downloadBtn = document.getElementById('downloadBtn');

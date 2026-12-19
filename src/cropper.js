@@ -191,7 +191,7 @@ function createCropper(inputId, previewId, cropBtnId, fileName, cropContainerId)
     cropBtn.textContent = translations[currentLang].confirm;
     cropBtn.style.margin = '16px auto 0 auto';
     cropBtn.style.display = 'block';
-    cropBtn.style.background = '#2f7d4a';
+    cropBtn.style.background = 'linear-gradient(90deg, #00b4d8 0%, #48cae4 100%)';
     cropBtn.style.color = '#fff';
     cropBtn.style.border = 'none';
     cropBtn.style.borderRadius = '8px';
@@ -199,16 +199,16 @@ function createCropper(inputId, previewId, cropBtnId, fileName, cropContainerId)
     cropBtn.style.fontSize = '1.08em';
     cropBtn.style.fontWeight = '600';
     cropBtn.style.letterSpacing = '0.5px';
-    cropBtn.style.boxShadow = '0 8px 18px rgba(47,125,74,0.16)';
+    cropBtn.style.boxShadow = '0 2px 8px rgba(0,180,216,0.13)';
     cropBtn.style.cursor = 'pointer';
     cropBtn.style.transition = 'background 0.2s, box-shadow 0.2s';
     cropBtn.onmouseover = function() {
-      cropBtn.style.background = '#245f3b';
-      cropBtn.style.boxShadow = '0 12px 22px rgba(47,125,74,0.22)';
+      cropBtn.style.background = 'linear-gradient(90deg, #0096c7 0%, #48cae4 100%)';
+      cropBtn.style.boxShadow = '0 4px 16px rgba(0,180,216,0.18)';
     };
     cropBtn.onmouseout = function() {
-      cropBtn.style.background = '#2f7d4a';
-      cropBtn.style.boxShadow = '0 8px 18px rgba(47,125,74,0.16)';
+      cropBtn.style.background = 'linear-gradient(90deg, #00b4d8 0%, #48cae4 100%)';
+      cropBtn.style.boxShadow = '0 2px 8px rgba(0,180,216,0.13)';
     };
     cropContainer.appendChild(cropBtn);
 
@@ -258,9 +258,9 @@ function createCropper(inputId, previewId, cropBtnId, fileName, cropContainerId)
     const minSide = cropRect.size;
     const dash = Math.max(4, Math.round(minSide * 0.025));
     cropCtx.setLineDash([dash, dash]);
-    cropCtx.strokeStyle = '#2f7d4a';
+    cropCtx.strokeStyle = '#00b4d8';
     cropCtx.lineWidth = cropBoxLineWidth;
-    cropCtx.shadowColor = '#2f7d4a';
+    cropCtx.shadowColor = '#00b4d8';
     cropCtx.shadowBlur = 6;
     cropCtx.strokeRect(cropRect.x, cropRect.y, cropRect.size, cropRect.size);
     cropCtx.setLineDash([]);
@@ -280,7 +280,7 @@ function createCropper(inputId, previewId, cropBtnId, fileName, cropContainerId)
       cropCtx.fillStyle = '#fff';
       cropCtx.fill();
       cropCtx.lineWidth = 2.5;
-      cropCtx.strokeStyle = '#2f7d4a';
+      cropCtx.strokeStyle = '#00b4d8';
       cropCtx.stroke();
     }
     cropCtx.restore();
