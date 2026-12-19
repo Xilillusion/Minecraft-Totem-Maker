@@ -3,12 +3,10 @@ A simple web app to generate custom Minecraft Bedrock Edition Totem of Undying t
 
 **Support both 64\*64 and 128\*128 skin**
 
-  <img width="800" alt="ScreenShot" src="https://github.com/user-attachments/assets/498f8bb4-ebd5-419d-85b2-d0940e2cf417" />
+  <img width="800" alt="ScreenShot" src="https://github.com/user-attachments/assets/ed84a987-a1b5-483e-9bc4-e24596f27333" />
 
 ## Introduction 
 - **支持中文：** 自动识别+右上角切换中英文 (虽然感觉没有中文应该也能看得懂)
-
-  <img width="500" alt="ScreenShot" src="https://github.com/user-attachments/assets/11144d35-0e3e-4df1-b483-f672714cea0c" />
 - **Just a web:** Just run the Python server and open your browser. Also able to put this on your website
 - **Compatible:** Each pack has its own UUID --multiple packages can be installed.
 - **User-friendly:** Intuitive interface with a simple cropping tool.
