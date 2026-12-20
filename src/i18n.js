@@ -4,7 +4,7 @@ const translations = {
     langBtn: "中文",
     title: "Custom Totem of Undying Generator",
     madeBy: "Made by",
-    uploadTip: "Upload your image and pack info (optionally) to create a Minecraft BE totem of undying texture pack.",
+    uploadTip: "Upload your image/skin (64x64 or 128x128) and pack info (optionally) to create a Minecraft BE totem of undying texture pack.",
     packName: "Pack Name:",
     packDescription: "Pack Description:",
     totemImage: "Totem Image (Required):",
