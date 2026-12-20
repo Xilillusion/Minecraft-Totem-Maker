@@ -14,9 +14,9 @@ A simple web app to generate custom Minecraft Bedrock Edition Totem of Undying t
 
 ## Usage
 
-1. Visit https://xilillusion.github.io/Minecraft-BE-Totem-Maker/ (RECOMMENDED)
+1. Visit https://xilillusion.github.io/Minecraft-Totem-Maker/ (RECOMMENDED)
 
-   OR https://minecraft-be-totem-maker.pages.dev/ 
+   OR https://minecraft-totem-maker.pages.dev/ 
    
    OR Download and run `index.html`
 3. Upload your image and (optionally) a pack icon.
